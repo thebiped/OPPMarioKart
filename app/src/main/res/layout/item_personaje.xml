@@ -1,0 +1,188 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_marginHorizontal="16dp">
+
+    <!-- Imagen del personaje ocupa la mitad superior -->
+    <FrameLayout
+        android:id="@+id/containerPersonaje"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/border_normal">
+
+        <ImageView
+            android:id="@+id/imgPersonaje"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:scaleType="centerInside"/>
+    </FrameLayout>
+
+    <!-- Nombre -->
+    <TextView
+        android:id="@+id/txtNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NOMBRE"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:textColor="#E53935"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Bloque de estadísticas con fondo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_stats"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Velocidad -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:padding="4dp">
+
+            <TextView
+                android:layout_width="50dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Velocidad"
+                android:textColor="#fff"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/barVelocidad"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_weight="3"
+                android:max="100"
+                android:progress="70"
+                android:progressDrawable="@drawable/progress_blue" />
+
+            <TextView
+                android:id="@+id/txtVelocidadValor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="6dp"
+                android:text="7/10"
+                android:textSize="16sp"
+                android:textColor="#fff" />
+        </LinearLayout>
+
+        <!-- Aceleración -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:padding="4dp">
+
+            <TextView
+                android:layout_width="50dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Aceleración"
+                android:textColor="#fff"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/barAceleracion"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_weight="3"
+                android:max="100"
+                android:progress="50"
+                android:progressDrawable="@drawable/progress_blue" />
+
+            <TextView
+                android:id="@+id/txtAceleracionValor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="6dp"
+                android:text="5/10"
+                android:textSize="16sp"
+                android:textColor="#fff" />
+        </LinearLayout>
+
+        <!-- Resistencia -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:padding="4dp">
+
+            <TextView
+                android:layout_width="50dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Resistencia"
+                android:textColor="#fff"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/barResistencia"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_weight="3"
+                android:max="100"
+                android:progress="60"
+                android:progressDrawable="@drawable/progress_blue" />
+
+            <TextView
+                android:id="@+id/txtResistenciaValor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="6dp"
+                android:text="6/10"
+                android:textSize="16sp"
+                android:textColor="#fff" />
+        </LinearLayout>
+
+        <!-- Peso -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:padding="4dp">
+
+            <TextView
+                android:layout_width="50dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Peso"
+                android:textColor="#fff"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/barPeso"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_weight="3"
+                android:max="100"
+                android:progress="40"
+                android:progressDrawable="@drawable/progress_blue" />
+
+            <TextView
+                android:id="@+id/txtPesoValor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="6dp"
+                android:text="4/10"
+                android:textSize="16sp"
+                android:textColor="#fff" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,30 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_main"
+    android:gravity="center">
+
+    <!-- Logo arriba -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:contentDescription="@string/app_name"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnComenzar"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Comenzar"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="14dp"
+        android:background="@drawable/btn_start"
+        android:textColor="@android:color/white"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="50dp"/>
+</RelativeLayout>
